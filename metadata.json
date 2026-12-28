@@ -1,0 +1,6 @@
+{
+  "name": "How LLMs Build on Each Other — 3D Architectural Lineage",
+  "description": "Interactive 3D architectural visualization tracing how U.S. and Chinese AI organizations built on each other's LLM innovations from 2021 to 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
